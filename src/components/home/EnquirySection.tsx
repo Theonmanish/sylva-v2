@@ -42,7 +42,7 @@ export function EnquirySection() {
             </a>
           </div>
 
-          {/* Custom Configurator */}
+          {/* Custom Configurator
           <div className="pt-10 border-t border-muted-gold/20">
             <span className="font-sans text-xs uppercase tracking-[0.28em] text-muted-gold mb-5 block">
               Create your own
@@ -73,7 +73,7 @@ export function EnquirySection() {
                 →
               </span>
             </a>
-          </div>
+          </div> */}
 
         </div>
       </div>
